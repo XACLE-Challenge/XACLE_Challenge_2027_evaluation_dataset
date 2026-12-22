@@ -13,7 +13,7 @@ This dataset consists of the following componets:
 
 	This dataset includes subjective evaluation scores for semantic alignment between audio and text.
 	The semantic-alignment score is on a an 11-point scale from 0 ("does not match at all") to 10 ("matched exactly").
-	Each audio–text pair is evaluated by four native English speakers for the training and validation sets and by eight native English speakers for the test set.
+	Each audio–text pair is evaluated by four native English speakers.
 
 - Average semantic-alignment scores
 	
