@@ -35,7 +35,7 @@ Please download from [here](https://y-okamoto.sakura.ne.jp/XACLE_Challenge/2027/
 
 ## Statistics
 
-|  | Test |
+|  | Evaluation |
 | :--- | ---: |
 | Evaluations | 16,000 |
 | Audio–text pairs | 4,000 |
