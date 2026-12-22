@@ -29,7 +29,7 @@ This dataset consists of the following componets:
 
 ## Download
 
-Please download from [here](https://y-okamoto.sakura.ne.jp/XACLE_Challenge/2027/dataset/XACLE_Challenge_2027_development_dataset.zip)
+Please download from [here](https://y-okamoto.sakura.ne.jp/XACLE_Challenge/2027/dataset/XACLE2027_evaluation_dataset.zip)
 
 
 
