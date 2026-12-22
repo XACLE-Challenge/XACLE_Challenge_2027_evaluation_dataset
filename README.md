@@ -11,9 +11,7 @@ This dataset consists of the following componets:
 
 ## Download
 
-To download the evaluation dataset, please send an email to dataset@xacle.org with “Download evaluation dataset” in the subject line. 
-You will receive an automated reply with the download link.
-<b>If you don't receive a reply after a while, please check your spam folder. If the email fails to send or you still don't receive a reply, please contact the organizer at y-oka@g.ecc.u-tokyo.ac.jp.<b>
+Please download from [here](https://y-okamoto.sakura.ne.jp/XACLE_Challenge/2027/dataset/XACLE_Challenge_2027_development_dataset.zip)
 
 
 
@@ -21,8 +19,10 @@ You will receive an automated reply with the download link.
 
 |  | Test |
 | :--- | ---: |
+| Evaluations | 16,000 |
 | Audio–text pairs | 4,000 |
 | Audio duration [s] | 38,744.6 |
+| Listeners | 800 |
 
 ## File format
 
